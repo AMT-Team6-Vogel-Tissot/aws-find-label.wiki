@@ -1,0 +1,12 @@
+
+[Utilisation des profiles](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/credentials.html)
+
+[Création de différents profiles AWS](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/setup-additional.html#setup-additional-credentials)
+
+[Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+
+[JUnit](https://junit.org/junit4/)
+
+[Documentation SDK 2 AWS](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/home.html)
+
+[slf4j](https://www.slf4j.org/)
