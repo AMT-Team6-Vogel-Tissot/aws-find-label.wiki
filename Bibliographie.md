@@ -10,3 +10,6 @@
 [Documentation SDK 2 AWS](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/home.html)
 
 [slf4j](https://www.slf4j.org/)
+
+[Utilisation des presigned url](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/examples-s3-presign.html)
+
