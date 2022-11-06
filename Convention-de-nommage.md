@@ -4,7 +4,6 @@
 - Écriture en camelCase des classes avec la première lettre en majuscule
 - Écriture en camelCase des méthodes, des variables et attributs avec la première lettre en minuscule
 - Écriture tout en majuscule des constantes
-- 
 
 # Tests
 
