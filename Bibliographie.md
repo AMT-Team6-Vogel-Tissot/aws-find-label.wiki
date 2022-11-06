@@ -16,3 +16,5 @@
 [Explication bucket AWS](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingBucket.html)
 
 [Convention de nommage des buckets](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html)
+
+[AWS Rekognition](https://docs.aws.amazon.com/rekognition/latest/dg/images-s3.html)
