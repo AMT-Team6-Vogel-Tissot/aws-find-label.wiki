@@ -13,3 +13,6 @@
 
 [Utilisation des presigned url](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/examples-s3-presign.html)
 
+[Explication bucket AWS](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingBucket.html)
+
+[Convention de nommage des buckets](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html)
