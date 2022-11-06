@@ -1,0 +1,3 @@
+Nous utilisons git flow pour la gestion de notre repository. Nous avons donc deux branches principales (main et develop), la branche main est utilisée pour les releases et la branche develop est utilisée pour l'intégration continue.
+
+Nous créons des features branches à chaque fois que des modifications/ajouts doivent être fait à l'application. Lorsque le travail sur la branche est terminée nous la mergons sur la branche develop.
