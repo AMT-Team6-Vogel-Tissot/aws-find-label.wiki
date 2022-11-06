@@ -1,0 +1,1 @@
+Le nom des méthodes, des variables et des classes sont en anglais et écrit en camel case
