@@ -22,3 +22,5 @@
 [AWS Rekognition](https://docs.aws.amazon.com/rekognition/latest/dg/images-s3.html)
 
 [Caractères à éviter dans les noms d'objects](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-keys.html)
+
+[Utilisation de Gson](https://howtodoinjava.com/gson/gson-serialize-deserialize-set/)
