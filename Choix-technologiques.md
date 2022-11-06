@@ -4,4 +4,4 @@
 
 - slf4j-api v.2.0.3, cette dépendance a été ajoutée pas par besoin mais parce que nous avions un message d'erreur qui s'affichait lors de l'utilisation du SDK 2 d'AWS. Nous avons donc décidé de l'intégrer aussi au projet même si nous le l'utilisons pas explicitement pour l'instant.
 
-- java 11, certaines actions utilisée dans les tests ou dans le SDK 2 (.builder(), etc..) font qu'il est nécessaire d'être en version 11 de java afin de pouvoir les utiliser.
+- java 11, certaines actions utilisée dans les tests ou dans le SDK 2 (.builder(), etc..) font qu'il est nécessaire d'être en version 11 de java afin de pouvoir les utiliser. De plus toutes les dépendances utilisées sont compatibles avec cette version de java.
