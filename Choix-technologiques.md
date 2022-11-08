@@ -4,6 +4,9 @@
 
 - slf4j-api v.2.0.3, cette dépendance a été ajoutée pas par besoin mais parce que nous avions un message d'erreur qui s'affichait lors de l'utilisation du SDK 2 d'AWS. Nous avons donc décidé de l'intégrer aussi au projet même si nous le l'utilisons pas explicitement pour l'instant.
 
-- java 11, certaines actions utilisée dans les tests ou dans le SDK 2 (.builder(), etc..) font qu'il est nécessaire d'être en version 11 de java afin de pouvoir les utiliser. De plus toutes les dépendances utilisées sont compatibles avec cette version de java.
+- java 17 temurin, nous avons décidé d'utiliser cette version de java car elle est LTS.
 
 - Gson v.2.10, utilisé pour permettre la sérialisation et dé-sérialisation de JSON. Nous avons décidé de l'utiliser car lors de nos recherches il nous a semblé être relativement simple d'utilisation et nous avions trouvé beaucoup de documentation pour nous aider.
+
+- maven 3.8, nous avons choisis cet outil pour build notre projet car il est simple à utiliser et nous avons une bonne expérience dessus.
+Nous avons ajouté le plug-in maven-assembly-plugin, qui nous permet de faire un package facilement et d'avoir les dépendances intégrées à l'intérieur
